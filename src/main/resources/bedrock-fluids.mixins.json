@@ -3,6 +3,7 @@
   "package": "dev.jab125.fluids.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "behaviour.FlowingFluidMixin",
     "storage.LevelChunkMixin",
     "storage.LevelChunkSectionMixin",
     "storage.LevelMixin",
