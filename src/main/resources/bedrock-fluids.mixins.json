@@ -3,18 +3,12 @@
   "package": "dev.jab125.fluids.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "BlockBehaviourAccessor",
-    "BlockBehaviourCacheMixin",
-    "BlockBehaviourMixin",
-    "ExampleMixin",
-    "FlowingFluidMixin",
-    "FluidStateMixin",
-    "SimpleWaterloggedBlockMixin",
-    "StateDefinitionMixin",
-    "StateHolderMixin",
-    "stupidblocks.WallBlockMixin"
+    "storage.LevelChunkMixin",
+    "storage.LevelChunkSectionMixin",
+    "storage.LevelMixin",
+    "storage.SerializableChunkDataMixin"
   ],
   "injectors": {
     "defaultRequire": 1
-	}
+  }
 }
